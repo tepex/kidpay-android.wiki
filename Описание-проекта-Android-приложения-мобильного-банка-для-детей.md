@@ -9,6 +9,8 @@
 #### 1.4. [DI](https://ru.wikipedia.org/wiki/%D0%92%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8) реализуется через [Dagger 2](https://google.github.io/dagger/)
 #### 1.5. Навигация
 Вопрос открыт
+#### 1.6. Безопасность
+Вопрос открыт
 
 ## 2. Структура проекта
 ### 2.1. Структура пакетов
@@ -51,7 +53,8 @@ app
 2 недели
 #### 3.10. Выпуск релизов
 Процедура выпуска релизов: вопрос открыт.
-#### 3.11. Мониторинг, аналитика, 
+#### 3.11. Мониторинг, аналитика, PUSH
+[Firebase](https://firebase.google.com/)
 ## 4. Полезные ссылки
 - [Классический пример Clean Arch](https://github.com/android10/Android-CleanArchitecture)
 - [Еще одна классика от Five](http://five.agency/android-architecture-part-1-every-new-beginning-is-hard/)
