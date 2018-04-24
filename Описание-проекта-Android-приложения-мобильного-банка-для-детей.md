@@ -1,16 +1,47 @@
 ## [1. Архитектура приложения](#1-Архитектура-приложения)
 ## [2. Структура проекта](#2-Структура-проекта)
-## [3. Стек технологий](#3-Стек-технологий)
-## [4. Рабочий процесс](#4-Рабочий-процесс)
-## [5. Полезные ссылки](#5-Полезные-ссылки)
+## [3. Рабочий процесс](#3-Рабочий-процесс)
+## [4. Полезные ссылки](#4-Полезные-ссылки)
 ## 1. Архитектура приложения
-1.1. В разработке проекта используются подход [Clean Architecture ](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) и принципы [SOLID](https://ru.wikipedia.org/wiki/SOLID_(%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)).<br>
-1.2. Взаимодействие с UI осуществляется по [MVP](https://ru.wikipedia.org/wiki/Model-View-Presenter), реализуемому через [Moxy](https://github.com/Arello-Mobile/Moxy).
+#### 1.1. В разработке проекта используются подход [Clean Architecture ](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) и принципы [SOLID](https://ru.wikipedia.org/wiki/SOLID_(%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)).
+#### 1.2. Взаимодействие с UI осуществляется по [MVP](https://ru.wikipedia.org/wiki/Model-View-Presenter), реализуемому через [Moxy](https://github.com/Arello-Mobile/Moxy).
+#### 1.3. [DI](https://ru.wikipedia.org/wiki/%D0%92%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8) реализуется через [Dagger 2](https://google.github.io/dagger/)
+#### 1.4. Навигация
+Вопрос открыт
 
 ## 2. Структура проекта
-## 3. Стек технологий
-## 4. Рабочий процесс
-## 5. Полезные ссылки
+### 2.1. Структура пакетов
+``` shell
+app
+├─ di
+├─ presentation
+│  ├─ view
+│  ├─ presenter
+│  └─ model
+├─ domain
+│  ├─ model
+│  └─ interactor (use case)
+└─ data
+   ├─ network
+   ├─ db
+   ├─ repositories
+   └─ model
+```
+### 2.2. Глобальные свойства проекта
+- applicationId?
+- minSdkVersion = 19?
+- app_name?
+
+## 3. Рабочий процесс
+#### 3.1. VCS — [GitHub]()
+#### 3.2. CI — [Jenkins]()
+#### 3.3. Issue tracking / Project managment — [Jira]()
+#### 3.4. Версифицирование
+[Семантическое](https://semver.org/lang/ru/).<br>Реализация: [Gradle plugin](https://plugins.gradle.org/plugin/com.gladed.androidgitversion)
+#### 3.5. Ccode Review
+#### 3.6. Code Style
+[Гугловский](https://google.github.io/styleguide/javaguide.html).<br>
+## 4. Полезные ссылки
 - [Классический пример Clean Arch](https://github.com/android10/Android-CleanArchitecture)
 - [Еще одна классика от Five](http://five.agency/android-architecture-part-1-every-new-beginning-is-hard/)
 - [Android Architecture Book](https://github.com/AndroidArchitecture/AndroidArchitectureBook#%D0%A3%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F)
